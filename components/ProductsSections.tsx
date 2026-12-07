@@ -22,7 +22,7 @@ import { Button } from "@/components/ui/button";
 import { cn, formatCurrency } from "@/lib/utils";
 
 const API_PRODUCTOS =
-  "https://proyectosnet-001-site1.jtempurl.com/api/productos";
+  "https://alexainsumos-api.runasp.net/api/productos";
 
 const PRODUCTS_PER_PAGE = 12;
 const WHATSAPP_NUMBER = "573142651558";

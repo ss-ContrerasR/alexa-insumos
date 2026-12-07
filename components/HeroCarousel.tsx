@@ -14,7 +14,7 @@ import {
 import { Button } from "@/components/ui/button";
 
 const API_PRODUCTOS =
-  "https://proyectosnet-001-site1.jtempurl.com/api/productos";
+  "https://alexainsumos-api.runasp.net/api/productos";
 
 interface Categoria {
   id: string;

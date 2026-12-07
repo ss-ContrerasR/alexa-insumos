@@ -77,7 +77,7 @@ interface ProductoImagenForm {
   esPrincipal: boolean;
 }
 
-const API_BASE = "https://proyectosnet-001-site1.jtempurl.com/api";
+const API_BASE = "https://alexainsumos-api.runasp.net/api";
 
 const API_CATEGORIAS = `${API_BASE}/categorias`;
 const API_PRODUCTOS = `${API_BASE}/productos`;
